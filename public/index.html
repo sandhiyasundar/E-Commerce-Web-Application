@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛍️ ShopEase</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#cart">Cart 🛒 <span id="cartCount">0</span></a>
+        <a href="#login">Login</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to ShopEase!</h2>
+    <p>Discover amazing products at the best prices.</p>
+    <a href="#products" class="shop-btn">Shop Now</a>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+    <div id="productList" class="product-grid"></div>
+</section>
+
+<section id="cart">
+    <h2>Shopping Cart</h2>
+    <div id="cartItems"></div>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <button onclick="checkout()">Place Order</button>
+</section>
+
+<section id="login">
+    <h2>User Login</h2>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="loginMessage"></p>
+</section>
+
+<section id="register">
+    <h2>Create Account</h2>
+    <input type="text" id="regName" placeholder="Your Name">
+    <input type="email" id="regEmail" placeholder="Email">
+    <input type="password" id="regPassword" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <p id="regMessage"></p>
+</section>
+
+<section id="admin">
+    <h2>Admin Dashboard</h2>
+
+    <h3>Add New Product</h3>
+    <input type="text" id="productName" placeholder="Product Name">
+    <input type="text" id="productDescription" placeholder="Description">
+    <input type="number" id="productPrice" placeholder="Price">
+    <input type="text" id="productImage" placeholder="Image URL">
+
+    <button onclick="addProduct()">Add Product</button>
+
+    <h3>Manage Products</h3>
+    <div id="adminProducts"></div>
+
+    <h3>All Orders</h3>
+    <button onclick="loadAllOrders()">View All Orders</button>
+    <div id="adminOrders"></div>
+</section>
+
+<section id="myOrders">
+    <h2>My Orders</h2>
+    <button onclick="loadMyOrders()">View My Orders</button>
+    <div id="orderHistory"></div>
+</section>
+
+<footer>
+    <p>© 2026 ShopEase. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
